@@ -1,0 +1,707 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            /* font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "맑은 고딕", helvetica, "Apple SD Gothic Neo", sans-serif; */
+            background-color: #f5f6f7;
+        }
+        
+        /* 헤더 */
+        /* 1. 헤더 전체 구조 */
+header {
+    background: white;
+    padding: 15px 0 20px; /* 위아래 여유 공간 추가 */
+}
+
+.header-container {
+    max-width: 1190px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* 양 끝 정렬 */
+    align-items: center;
+    padding: 0 20px;
+    margin-bottom: 25px; /* 검색창과의 간격 */
+}
+
+/* 2. 상단 좌측 (메뉴 + 페이) */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-icon {
+    width: 24px;
+    height: 18px; /* 실제 비율에 맞게 조정 */
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-icon span {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background: #000;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    border: 1.5px solid #000;
+    padding: 1px 8px;
+    border-radius: 20px; /* 동그란 타원형 */
+    color: #000;
+}
+
+/* 3. 상단 우측 (알림 + 장바구니) */
+.header-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.icon {
+    width: 28px;
+    height: 28px;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%; /* 실제 네이버는 원형 아이콘 사용 */
+    cursor: pointer;
+}
+
+/* 4. 중앙 검색바 (가운데 정렬) */
+.search-area {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.search-bar {
+    width: 100%;
+    max-width: 680px; /* 검색바 너비 확장 */
+    height: 56px;
+    border: 2px solid #03c75a; /* 네이버 고유 초록색 */
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    background: white;
+}
+
+.search-bar .n-logo {
+    color: #03c75a;
+    font-size: 24px;
+    font-weight: 900;
+    margin-right: 15px;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.search-icon {
+    color: #03c75a;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* 5. 네비게이션 바 (아이콘 컬러 및 간격) */
+.nav-bar {
+    background: white;
+    padding: 10px 0 20px;
+    border-top: 1px solid #e4e8eb; /* 상단 구분선 추가 */
+}
+
+.nav-container {
+    max-width: 1190px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* 아이콘들 고르게 분산 */
+    padding: 0 20px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.nav-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px; /* 약간 각진 둥근 사각형 */
+}
+
+/* 서비스별 포인트 컬러 적용 */
+.nav-icon.green { background-color: #03c75a; } /* 메일, 카페, 블로그 */
+.nav-icon.blue { background-color: #4792f7; }  /* 쇼핑, 뉴스, 증권 */
+.nav-icon.lightgreen { background-color: #00ffa3; } /* 치지직 */
+
+.nav-text {
+    font-size: 13px;
+    color: #333;
+}
+        
+        /* 메인 컨텐츠 */
+        .main-container {
+            max-width: 1190px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        
+        /* 광고 배너 */
+        .ad-banner {
+            background: #ccc;
+            height: 80px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        
+        /* 컨텐츠 그리드 */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 20px;
+        }
+        
+        /* 왼쪽 컬럼 */
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        /* 뉴스 섹션 */
+        .news-section {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .news-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .news-tabs {
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+        }
+        
+        .tab {
+            color: #666;
+            cursor: pointer;
+        }
+        
+        .tab.active {
+            color: #000;
+            font-weight: bold;
+        }
+        
+        .news-badge {
+            background: #ff4545;
+            color: white;
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-left: 5px;
+        }
+        
+        .news-source {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .source-item {
+            font-size: 13px;
+            color: #666;
+            cursor: pointer;
+        }
+        
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .news-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .news-image {
+            width: 100%;
+            height: 100px;
+            background: #e0e0e0;
+            border-radius: 8px;
+        }
+        
+        .news-publisher {
+            font-size: 12px;
+            color: #666;
+        }
+        
+        .news-title {
+            font-size: 14px;
+            line-height: 1.4;
+            color: #000;
+        }
+        
+        .news-time {
+            font-size: 11px;
+            color: #999;
+        }
+        
+        /* 쇼핑 섹션 */
+        .shopping-section {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .section-header {
+            display: flex;
+            /* justify-content: space-between; */
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 15px;
+            font-size: 14px;
+        }
+        
+        .section-title.active {
+            color: #000;
+            font-weight: bold;
+        }
+
+        .section-title {
+            color: #666;
+            cursor: pointer;
+
+        }
+        
+        .shopping-filters {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-tag {
+            padding: 6px 12px;
+            background: #f5f5f5;
+            border-radius: 15px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        
+        .shopping-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        
+        .shopping-item {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .shopping-image {
+            width: 100%;
+            height: 150px;
+            background: #e0e0e0;
+            border-radius: 8px;
+        }
+        
+        .shopping-title {
+            font-size: 13px;
+            line-height: 1.3;
+        }
+        
+        /* 비디오 섹션 */
+        .video-section {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        
+        .video-item {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .video-thumbnail {
+            width: 100%;
+            height: 120px;
+            background: #e0e0e0;
+            border-radius: 8px;
+            position: relative;
+        }
+        
+        .video-duration {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 11px;
+        }
+        
+        .video-title {
+            font-size: 13px;
+            line-height: 1.3;
+        }
+        
+        .video-creator {
+            font-size: 11px;
+            color: #666;
+        }
+        
+        /* 오른쪽 컬럼 */
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        /* 로그인 박스 */
+        .login-box {
+            background: white;
+            border-radius: 12px;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .login-text {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .login-button {
+            width: 100%;
+            padding: 12px;
+            background: #00c73c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .login-options {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 12px;
+            color: #666;
+        }
+        
+        /* 사이드 광고 */
+        .side-ad {
+            background: #ccc;
+            height: 250px;
+            border-radius: 12px;
+        }
+        
+        /* 주식 섹션 */
+        .stock-section {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .stock-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .stock-name {
+            font-size: 14px;
+        }
+        
+        .stock-price {
+            text-align: right;
+        }
+        
+        .stock-value {
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .stock-change {
+            font-size: 12px;
+            color: #e52528;
+        }
+        
+        .stock-change.down {
+            color: #4374d9;
+        }
+        
+        /* 날씨 섹션 */
+        .weather-section {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .weather-main {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .weather-icon {
+            width: 60px;
+            height: 60px;
+            background: #ffd700;
+            border-radius: 50%;
+        }
+        
+        .weather-temp {
+            font-size: 32px;
+            font-weight: bold;
+        }
+        
+        .weather-location {
+            font-size: 13px;
+            color: #666;
+        }
+        
+        .weather-forecast {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        
+        .forecast-day {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .forecast-icon {
+            width: 30px;
+            height: 30px;
+            background: #ccc;
+            border-radius: 50%;
+            margin: 5px auto;
+        }
+        
+        .forecast-date {
+            font-size: 11px;
+            color: #666;
+        }
+        
+        .forecast-temp {
+            font-size: 12px;
+        }
+        
+        /* 푸터 */
+        /* 기본 푸터 배경 및 컨테이너 (유지 및 소폭 조정) */
+footer {
+    background: #f7f9fa;
+    margin-top: 40px;
+    padding: 30px 0 40px;
+    border-top: 1px solid #e4e8eb;
+    font-family: -apple-system, sans-serif;
+}
+
+.footer-container {
+    max-width: 1130px; /* 네이버 표준 너비로 조정 */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 1. 푸터 광고 영역 (기존 스타일 유지) */
+.footer-ads {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.footer-ad-card {
+    background: white;
+    border: 1px solid #ebecef; /* 경계선 추가로 깔끔하게 */
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.footer-ad-image {
+    width: 80px;
+    height: 80px;
+    background: #d0d0d0;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.footer-ad-content { flex: 1; }
+.footer-ad-label {
+    display: inline-block;
+    background: #f0f2f4;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-bottom: 5px;
+    color: #888;
+}
+.footer-ad-title { font-size: 13px; font-weight: bold; margin-bottom: 4px; color: #000; }
+.footer-ad-desc { font-size: 11px; color: #666; line-height: 1.4; }
+
+/* 2. 공지사항 영역 (배치 수정) */
+.footer-notice {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ebecef;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+.notice-left { font-weight: bold; }
+.notice-text { font-weight: normal; color: #666; margin-left: 15px; }
+.service-all { font-weight: bold; color: #000; text-decoration: none; }
+
+/* 2. 중간 영역 (Partners/Developers + 웨일/기업) */
+.footer-middle {
+    display: flex;
+    justify-content: space-between; /* 텍스트는 왼쪽, 아이콘은 오른쪽 끝으로 */
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+/* 좌측 텍스트 정렬 */
+.middle-left-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.link-row {
+    display: flex;
+    align-items: center;
+}
+
+.row-label {
+    font-size: 12px;
+    font-weight: bold;
+    width: 85px; /* Partners, Developers 글자 공간 고정 */
+    flex-shrink: 0;
+}
+
+.footer-link-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+}
+
+.footer-link-list span {
+    font-size: 12px;
+    color: #505050;
+    position: relative;
+    padding-right: 20px;
+}
+
+/* 세로 바 (|) 넣기 */
+.footer-link-list span::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 10px;
+    background: #d3d5d7;
+}
+.footer-link-list span:last-child::after { display: none; }
+
+/* 우측 웨일/기업 아이콘 정렬 */
+.middle-right-apps {
+    display: flex;
+    gap: 25px;
+}
+
+.app-item {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* 글자와 아이콘 사이 간격 */
+}
+
+.app-text { text-align: right; }
+.app-name { display: block; font-size: 12px; font-weight: bold; color: #000; }
+.app-sub { font-size: 11px; color: #888; }
+
+.app-icon {
+    width: 38px;
+    height: 38px;
+    background: #eee;
+    border-radius: 8px;
+}
+.app-icon.corp { 
+    background: #000; 
+    color: #fff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* 3. 최하단 법적 고지 + 카피라이트 (일렬 배치) */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid #ebecef;
+    gap: 20px;
+}
+
+.bottom-links {
+    display: flex;
+    gap: 15px;
+    font-size: 12px;
+    color: #505050;
+}
+
+.copyright {
+    font-size: 12px;
+    font-weight: bold;
+    color: #000;
+}
