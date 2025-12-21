@@ -8,274 +8,414 @@
 </head>
 <body>
      <header>
-     <div class="header-container">
-        <div class="header-left">
-            <div class="menu-icon"><span></span><span></span><span></span></div>
-            <div class="logo">pay</div>
+        <div class="header-container">
+            <div class="header-left">
+                <div class="menu-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="logo">pay</div>
+            </div>
+            <div class="header-icons">
+                <div class="icon"></div>
+                <div class="icon"></div>
+            </div>
         </div>
-        <div class="header-icons">
-            <div class="icon"></div>
-            <div class="icon"></div>
+        <div class="search-area">
+            <div class="search-bar">
+                <div class="n-logo">N</div>
+                <input type="text" placeholder="">
+                <div class="search-icon">🔍</div>
+            </div>
         </div>
-    </div>
+    </header>
     
-    <div class="search-area">
-        <div class="search-bar">
-            <span class="n-logo">N</span>
-            <input type="text" placeholder="검색어를 입력해 주세요">
-            <div class="search-icon">🔍</div>
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-item">
+                <div class="nav-icon green"></div>
+                <span class="nav-text">메일</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon green"></div>
+                <span class="nav-text">카페</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon green"></div>
+                <span class="nav-text">블로그</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon blue"></div>
+                <span class="nav-text">쇼핑</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon blue"></div>
+                <span class="nav-text">뉴스</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon blue"></div>
+                <span class="nav-text">증권</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon blue"></div>
+                <span class="nav-text">부동산</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon blue"></div>
+                <span class="nav-text">지도</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon blue"></div>
+                <span class="nav-text">웹툰</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon lightgreen"></div>
+                <span class="nav-text">치지직</span>
+            </div>
         </div>
-    </div>
-</header>
-
-<nav class="nav-bar">
-    <div class="nav-container">
-        <div class="nav-item"><div class="nav-icon green"></div><span class="nav-text">메일</span></div>
-        <div class="nav-item"><div class="nav-icon green"></div><span class="nav-text">카페</span></div>
-        <div class="nav-item"><div class="nav-icon green"></div><span class="nav-text">블로그</span></div>
-        <div class="nav-item"><div class="nav-icon blue"></div><span class="nav-text">쇼핑</span></div>
-        <div class="nav-item"><div class="nav-icon blue"></div><span class="nav-text">뉴스</span></div>
-        <div class="nav-item"><div class="nav-icon blue"></div><span class="nav-text">증권</span></div>
-        <div class="nav-item"><div class="nav-icon blue"></div><span class="nav-text">부동산</span></div>
-        <div class="nav-item"><div class="nav-icon blue"></div><span class="nav-text">지도</span></div>
-        <div class="nav-item"><div class="nav-icon blue"></div><span class="nav-text">웹툰</span></div>
-        <div class="nav-item"><div class="nav-icon lightgreen"></div><span class="nav-text">치지직</span></div>
-    </div>
-</nav>
+    </nav>
     
-    <!-- 메인 컨텐츠 -->
     <main class="main-container">
-        <!-- 광고 배너 -->
         <div class="ad-banner">광고 배너</div>
         
         <div class="content-grid">
-            <!-- 왼쪽 컬럼 -->
             <div class="left-column">
-                <!-- 뉴스 섹션 -->
                 <section class="news-section">
                     <div class="news-header">
                         <div class="news-tabs">
                             <span class="tab active">뉴스스탠드</span>
                             <span class="tab">언론사편집</span>
-                            <span class="tab">엔터<span class="news-badge">LIVE</span></span>
-                            <span class="tab">스포츠</span>
+                            <span class="tab">엔터</span>
+                            <span class="tab">스포츠<span class="news-badge">LIVE</span></span>
                             <span class="tab">경제</span>
                             <span class="tab">쇼핑투데이</span>
                         </div>
                     </div>
                     
                     <div class="news-source">
-                        <span class="source-item">분야별 뉴스 ▼</span>
-                        <span class="source-item">국민일보</span>
-                        <span class="source-item">[속보] 여의도역 신안산선 매물자 전원 구조...1명 심정지</span>
+                        <span class="source-dropdown">분야별 뉴스 ▼</span>
+                        <span class="source-item">YTN</span>
+                        <span class="source-headline">'말말말' 날긴 엄무보고...투덤한 국정강 정잭 유말?</span>
+                        <span style="margin-left: auto; font-weight: 500; cursor: pointer;">뉴스홈</span>
                     </div>
                     
                     <div class="news-grid">
                         <div class="news-card">
                             <div class="news-image"></div>
-                            <div class="news-publisher">서울경제</div>
-                            <div class="news-title">"매일 전자레인지에 데워먹는데 어쩌나"...밥 먹은 후 속 더부룩...</div>
-                            <div class="news-time">12월 18일 16:17</div>
+                            <div class="news-content">
+                                <div class="news-publisher">
+                                    국민일보
+                                    <span class="news-bookmark">구독 +</span>
+                                </div>
+                                <div class="news-title">"계아 누드기아?" 200미리 쏘아저 나은 가격잇 [깨하우스]</div>
+                                <div class="news-time">12월 20일 17:34</div>
+                            </div>
                         </div>
                         
                         <div class="news-card">
                             <div class="news-image"></div>
-                            <div class="news-publisher">한국경제</div>
-                            <div class="news-title">'박나래 첫 단추 잘못 끼웠나'변호사 "나라면 절대 저렇게 조언...</div>
-                            <div class="news-time">12월 18일 16:19</div>
+                            <div class="news-content">
+                                <div class="news-publisher">
+                                    부산일보
+                                    <span class="news-bookmark">구독 +</span>
+                                </div>
+                                <div class="news-title">'실기 어려워서...' 증학생 아들 버리고 클래 이사간 40대 친모</div>
+                                <div class="news-time">12월 20일 18:27</div>
+                            </div>
                         </div>
                         
                         <div class="news-card">
                             <div class="news-image"></div>
-                            <div class="news-publisher">파이낸셜뉴스</div>
-                            <div class="news-title">"박나래, 문장마다 입 꾹 다무는 모습..." 해명 영상, 오히려 '독'... </div>
-                            <div class="news-time">12월 18일 16:07</div>
+                            <div class="news-content">
+                                <div class="news-publisher">
+                                    동아일보
+                                    <span class="news-bookmark">구독 +</span>
+                                </div>
+                                <div class="news-title">시미아-김은빈 부부 됐다. 결혼한 보 공개하며 3억원 기부</div>
+                                <div class="news-time">12월 20일 23:18</div>
+                            </div>
                         </div>
                         
                         <div class="news-card">
                             <div class="news-image"></div>
-                            <div class="news-publisher">해럴드경제</div>
-                            <div class="news-title">"스스로 되돌아 보길"...유재석, '조폭 연루' 조세호에 입 열었다</div>
-                            <div class="news-time">12월 18일 16:25</div>
+                            <div class="news-content">
+                                <div class="news-publisher">
+                                    국제신문
+                                    <span class="news-bookmark">구독 +</span>
+                                </div>
+                                <div class="news-title">곰 긱거희통격 6사가 밝 만에 조사 충돌...6개 원의 모둔 부인</div>
+                                <div class="news-time">12월 20일 22:35</div>
+                            </div>
                         </div>
+                    </div>
+                    
+                    <div class="news-pagination">
+                        <div class="pagination-arrow">‹</div>
+                        <span class="pagination-text">언론사 다보기 1/21</span>
+                        <div class="pagination-arrow">›</div>
                     </div>
                 </section>
                 
-                <!-- 쇼핑 섹션 -->
                 <section class="shopping-section">
-                    <div class="section-header">
-                        <span class="section-title active">쇼핑</span>
-                        <span class="section-title">맨즈</span>
-                        <span class="section-title">브랜드샵</span>
-                        <span class="section-title">추천핫딜</span>
-                        <span class="section-title">쇼핑라이브</span>
-                        <span style="font-size: 12px; color: #666;">1/13</span>
-                    </div>
-                    
-                    <div class="shopping-grid">
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">12분 새밥 완성! 실리콘 저당밥솥</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">악취 냄새 고민 5분이면 해결!</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">인생아우터 BEST 50%할인패딩</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">이렇게~ 입으니 남친이 좋아해!</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">실물보고반한팻 FW전상품~50%</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">안전자산 순금! 3종택1 반지!</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">찬바람 완벽차단 최대 93% OFF</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">전기장판 NO! 극세사로 따뜻해</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">국내 유일 특허 TENS 손목 케어</div>
-                        </div>
-                        
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">한파에도 예뻐 겨울 BIG 세일!</div>
-                        </div>
+    <div class="section-header">
+        <div class="section-nav">
+            <span class="page-number"><strong>1</strong>/13</span>
+            <div class="nav-arrow-group">
+                <button class="nav-arrow">‹</button>
+                <button class="nav-arrow">›</button>
+            </div>
+        </div>
+    </div>
 
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">24K 순금물고기 금테크 반지</div>
-                        </div>
+    <div class="shopping-tabs">
+        <span class="shopping-tab active">쇼핑</span>
+        <span class="shopping-tab">맨즈</span>
+        <span class="shopping-tab">브랜드샵</span>
+        <span class="shopping-tab">추천핫딜</span>
+        <span class="shopping-tab">쇼핑라이브</span>
+    </div>
 
-                        <div class="shopping-item">
-                            <div class="shopping-image"></div>
-                            <div class="shopping-title">수납의 순간 오브제가 되다</div>
-                        </div>
-                    </div>
-                </section>
+    <div class="shopping-main">
+        <div class="shopping-left-section">
+            <div class="mall-list-box">
+                <div class="mall-row">
+                    <span>쿠팡</span> <i class="dot"></i> <span>G마켓</span> <i class="dot"></i> <span>옥션</span>
+                </div>
+                <div class="mall-row">
+                    <span>올리브영</span> <i class="dot"></i> <span>11번가</span>
+                </div>
+                <div class="mall-row">
+                    <span>SSG닷컴</span> <i class="dot"></i> <span>GS SHOP</span>
+                </div>
+                <div class="mall-row">
+                    <span>하프클럽</span> <i class="dot"></i> <span>CJ온스타일</span>
+                </div>
+                <div class="mall-row">
+                    <span>패션플러스</span> <i class="dot"></i> <span>이마트몰</span>
+                </div>
+            </div>
+            
+            <div class="mall-footer-links">
+                <span>주문배송</span>
+                <span class="divider"></span>
+                <span>장바구니</span>
+            </div>
+
+            <div class="shopping-ad-left">
+                <div class="ad-logo">J·ESTINA</div>
+                <div class="ad-image"></div>
+                <div class="ad-title">단 7일, 한정 특가!</div>
+                <div class="ad-discount">UP TO 50% OFF</div>
+                <div class="ad-button">리미티드 SALE!</div>
+            </div>
+        </div>
+
+        <div class="shopping-grid">
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">올해 마지막특가 최대 93%OFF</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">얼리버드 특가나 최대 55% SET</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">대세는별로아랍 방항제빠먹블까</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">너무착한 대판털 박물팩 거울등가</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">트렌디박사아웃도 브랜드 컬러디...</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">안감 따뜻 FUR~ 거붕이 스니커즈</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">스떡에 피자라니 최강인 최애템</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">안경 바꾸던니 주워에서 따라사</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">지금 남씨에 딱 블라밸 코트</div>
+            </div>
+            <div class="shopping-item">
+                <div class="shopping-image"></div>
+                <div class="shopping-title">42도 온점절로 눈가름썰 홀롬~</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="shopping-banner">
+        오늘의 혜택&nbsp;&nbsp;&nbsp;<strong>크리스마스 특가!</strong> 메리 독립 찬스 지금 바로 확인 GO
+    </div>
+
+    <div class="shopping-pagination">
+        <div class="pagination-arrow">‹</div>
+        <span class="pagination-text">쇼핑아이템 더보기 <strong>1</strong>/13</span>
+        <div class="pagination-arrow">›</div>
+    </div>
+</section>
                 
                 <!-- 비디오 섹션 -->
                 <section class="video-section">
-                    <div class="section-header">
-                        <span class="section-title">추천</span>
-                        <span class="section-title">카테크</span>
-                        <span class="section-title">웹툰</span>
-                        <span class="section-title active">패션뷰티</span>
-                        <span class="section-title">라방푸드</span>
-                        <span class="section-title">책방</span>
-                        <span class="section-title">지식</span>
-                        <span class="section-title">건강</span>
-                        <span class="section-title">게임</span>
+                    <div class="video-tabs">
+                        <span class="video-tab">추천</span>
+                        <span class="video-tab">카테고</span>
+                        <span class="video-tab">웹툰</span>
+                        <span class="video-tab active">패션뷰티</span>
+                        <span class="video-tab">리빙푸드</span>
+                        <span class="video-tab">책방</span>
+                        <span class="video-tab">지식</span>
+                        <span class="video-tab">건강</span>
+                        <span class="video-tab">게임</span>
+                        <span style="margin-left: auto; color: #505050; cursor: pointer;">구독홈 ›</span>
                     </div>
                     
                     <div class="video-grid">
                         <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:59</span>
+                            <div class="video-thumbnail"></div>
+                            <div class="video-content">
+                                <div class="video-title">노라 후리가게주먹밥 도시락 명란마요 참치마요 주먹밥 만드...</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>묘묘</span>
+                                </div>
                             </div>
-                            <div class="video-title">갈라지는 가르마 모류교정 컷펌[]</div>
-                            <div class="video-creator">루브아 대표원장 루이</div>
                         </div>
-                        
-                        <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:18</span>
-                            </div>
-                            <div class="video-title">스트릿패션 3667: 추워도 스타일은 포기 못해! 겨울 스..</div>
-                            <div class="video-creator">디트리</div>
-                        </div>
-                        
-                        <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:40</span>
-                            </div>
-                            <div class="video-title">겨울 아우터 이렇게 입지 마세요. 노티나는 최악의 코..</div>
-                            <div class="video-creator">깊쁨이</div>
-                        </div>
-                        
                         <div class="video-item">
                             <div class="video-thumbnail">
                                 <span class="video-duration">AD</span>
                             </div>
-                            <div class="video-title">얼굴이 갸름해보이는 비니 착용법 #비니#비니모자#..</div>
-                            <div class="video-creator">줍줍박스</div>
-                        </div>
-                        
-                        <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:59</span>
+                            <div class="video-content">
+                                <div class="video-title">당가슴살복음밥 만드는법 닭가슴살다이어트요리 다이어트식...</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>popo</span>
+                                </div>
                             </div>
-                            <div class="video-title">미루고 미루던 절망의 새치염색🤣 다행히 맞는 조합..</div>
-                            <div class="video-creator">화칭하는 청담언니</div>
                         </div>
-                        
                         <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:18</span>
+                            <div class="video-thumbnail"></div>
+                            <div class="video-content">
+                                <div class="video-title">양배추단근리체 만들기 다이어트에 좋은 샐러드</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>유유남</span>
+                                </div>
                             </div>
-                            <div class="video-title">👉프로필 링크 438번에서 확인🔍 요즘 입소문 난 이..</div>
-                            <div class="video-creator">빛나홍</div>
                         </div>
-                        
-                        <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:30</span>
-                            </div>
-                            <div class="video-title">룩의 완성은 주얼리| 디자이너 브랜드 FOTL 위시리스트</div>
-                            <div class="video-creator">weneedlight</div>
-                        </div>
-                        
                         <div class="video-item">
                             <div class="video-thumbnail">
                                 <span class="video-duration">AD</span>
                             </div>
-                            <div class="video-title">H&M 성수 매장 방문 • FW 주요 아이템 리뷰</div>
-                            <div class="video-creator">요나 YONA</div>
-                        </div>
-                        
-                        <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">00:30</span>
+                            <div class="video-content">
+                                <div class="video-title">겨울 여행이 빛나는 홍콩 ... 홍콩 여행은 가볼 사면, 커...</div>
+                                <div class="video-creator">
+                                    <span>캐세이퍼시픽항공</span>
+                                </div>
                             </div>
-                            <div class="video-title">여드름은 유전입니다 생활습관을 바꾸셔야합니다 투..</div>
-                            <div class="video-creator">투은희 피부코치</div>
                         </div>
-                        
                         <div class="video-item">
-                            <div class="video-thumbnail">
-                                <span class="video-duration">06:16</span>
+                            <div class="video-thumbnail"></div>
+                            <div class="video-content">
+                                <div class="video-title">성시경 부추단맛잡채 만들기 원팬잡채 레시피 냉동 대패삽겹...</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>손여사</span>
+                                </div>
                             </div>
-                            <div class="video-title">그거 아세요? #그로잉살롱 본점 메이쌤은 #망한머리..</div>
-                            <div class="video-creator">그로잉살롱</div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-thumbnail"></div>
+                            <div class="video-content">
+                                <div class="video-title">원팬 오일파스타 만들기 새우 알리오 올리오 파스타 소스 레시피</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>홍이맘</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-thumbnail"></div>
+                            <div class="video-content">
+                                <div class="video-title">멕칸 오일파스타 레시피 원팬 명란파스타 만들기</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>투우맘</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-thumbnail"></div>
+                            <div class="video-content">
+                                <div class="video-title">양배추참치덮밥 다이어트 안배추요리 참치 양배추덮밥 레시피</div>
+                                <div class="video-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>라임산듀</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
+                    
+                    <span class="video-section-title">대머별 레시피</span>
+                    
+                    <div class="video-recommendations-wrapper">
+                        <div class="video-recommendations">
+                            <div class="video-rec-item">
+                                <div class="video-rec-thumbnail"></div>
+                                <div class="video-rec-tag">#직장인도시락</div>
+                                <div class="video-rec-title">직장인 점심도시락메뉴 일주일·샐러드 다이어트식단...</div>
+                                <div class="video-rec-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>헬리콥리맘</span>
+                                </div>
+                            </div>
+                            <div class="video-rec-item">
+                                <div class="video-rec-thumbnail"></div>
+                                <div class="video-rec-tag">#팰리고추구절</div>
+                                <div class="video-rec-title">팰리 고추절 레시피 팰리고추 구절 요리 가정식 반찬...</div>
+                                <div class="video-rec-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>혜클리</span>
+                                </div>
+                            </div>
+                            <div class="video-rec-item">
+                                <div class="video-rec-thumbnail"></div>
+                                <div class="video-rec-tag">#어향밥</div>
+                                <div class="video-rec-title">버터 간장계란밥 레시피 계란밥 어향밥</div>
+                                <div class="video-rec-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>대지니</span>
+                                </div>
+                            </div>
+                            <div class="video-rec-item">
+                                <div class="video-rec-thumbnail"></div>
+                                <div class="video-rec-tag">#스팸김치제육볶</div>
+                                <div class="video-rec-title">김치제육을 만들기 레시피 스팸 김치볶음 만드는 법</div>
+                                <div class="video-rec-creator">
+                                    <div class="creator-icon"></div>
+                                    <span>혜클리</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-nav-arrow next">›</div>
+                    </div>
+                    
+                    <div class="video-more">펼쳐보기 +</div>
                 </section>
             </div>
             
-            <!-- 오른쪽 컬럼 -->
             <div class="right-column">
-                <!-- 로그인 박스 -->
                 <div class="login-box">
                     <p class="login-text">네이버를 더 안전하고 편리하게 이용하세요</p>
                     <button class="login-button">NAVER 로그인</button>
@@ -288,16 +428,38 @@
                     </div>
                 </div>
                 
-                <!-- 광고 -->
                 <div class="side-ad"></div>
-
-                <!-- 날씨 -->
+                
+                <section class="stock-section">
+                    <div class="section-header">
+                        <span class="section-title">증시</span>
+                    </div>
+                    <div class="stock-item">
+                        <span class="stock-name">코스피</span>
+                        <div class="stock-price">
+                            <div class="stock-value">3,994.51</div>
+                            <div class="stock-change">▼0.28% 107,600</div>
+                        </div>
+                    </div>
+                    <div class="stock-item">
+                        <span class="stock-name">SK에이낙스</span>
+                        <div class="stock-price">
+                            <div class="stock-value">▲0.01% 552,000</div>
+                        </div>
+                    </div>
+                    <div class="stock-item">
+                        <span class="stock-name">LG에너지...</span>
+                        <div class="stock-price">
+                            <div class="stock-value">▼9.90% 378,500</div>
+                        </div>
+                    </div>
+                </section>
+                
                 <section class="weather-section">
                     <div class="section-header">
                         <span class="section-title">날씨</span>
                         <span style="font-size: 12px; color: #666;">부산시 용당동</span>
                     </div>
-                    
                     <div class="weather-main">
                         <div class="weather-icon"></div>
                         <div>
@@ -305,10 +467,9 @@
                             <div class="weather-location">맑음</div>
                         </div>
                     </div>
-                    
                     <div class="weather-forecast">
                         <div class="forecast-day">
-                            <div class="forecast-date">17시</div>
+                            <div class="forecast-date">17/서</div>
                             <div class="forecast-icon"></div>
                             <div class="forecast-temp">10°</div>
                         </div>
@@ -335,142 +496,111 @@
                     </div>
                 </section>
                 
-                <!-- 주식 -->
-                <section class="stock-section">
-                    <div class="section-header">
-                        <span class="section-title">증시</span>
-                    </div>
-
-                    <!-- <div class="stock-item">
-                        <span class="stock-name">삼성전자</span>
-                        <div class="stock-price">
-                            <div class="stock-value">▼0.28% 107,600</div>
-                        </div> -->
-                    
-                    <div class="stock-item">
-                        <span class="stock-name">SK하이닉스</span>
-                        <div class="stock-price">
-                            <div class="stock-value">▲0.18% 552,000</div>
-                        </div>
-                    </div>
-                    
-                    <div class="stock-item">
-                        <span class="stock-name">LG에너지...</span>
-                        <div class="stock-price">
-                            <div class="stock-value">▼8.90% 378,500</div>
-                        </div>
-                    </div>
-                </section>
-                
-                <!-- 사이드 광고 -->
                 <div class="side-ad"></div>
             </div>
         </div>
     </main>
     
-    <!-- 푸터 -->
-    <footer class="naver-footer">
-    <div class="footer-container">
-        <div class="footer-ads">
-            <div class="footer-ad-card">
-                <div class="footer-ad-image"></div>
-                <div class="footer-ad-content">
-                    <div class="footer-ad-label">AD</div>
-                    <div class="footer-ad-label">유니세프</div>
-                    <div class="footer-ad-title">할아버는 나를 아내라고 불러요</div>
-                    <div class="footer-ad-desc">15살 아내, 73살 남편 손지다 부부 이야기 확인하기</div>
-                </div>
-            </div>
-            
-            <div class="footer-ad-card">
-                <div class="footer-ad-image"></div>
-                <div class="footer-ad-content">
-                    <div class="footer-ad-label">AD</div>
-                    <div class="footer-ad-label">초록우산</div>
-                    <div class="footer-ad-title">10살 영재 정인이 돕기</div>
-                    <div class="footer-ad-desc">돈이 부족해 사지 못한 문제집을 외워야 되요</div>
-                </div>
-            </div>
-            
-            <div class="footer-ad-card">
-                <div class="footer-ad-image"></div>
-                <div class="footer-ad-content">
-                    <div class="footer-ad-label">AD</div>
-                    <div class="footer-ad-label">네이버 커넥트재단</div>
-                    <div class="footer-ad-title">하버드가 18년째 끓여온 기본기</div>
-                    <div class="footer-ad-desc">프로그래밍 입문자라면 시작은 언제나 C550!</div>
-                </div>
-            </div>
-        </div>
-        
+    <footer>
         <div class="footer-container">
-    <div class="footer-notice">
-        <div class="notice-left">
-            공지사항 
-        </div>
-        <a href="#" class="service-all">서비스 전체보기 〉</a>
-    </div>
-
-    <div class="footer-middle">
-        <div class="middle-left-links">
-            <div class="link-row">
-                <span class="row-label">Partners</span>
-                <div class="footer-link-list">
-                    <span>프로젝트 꽃</span>
-                    <span>네이버 비즈니스</span>
-                    <span>네이버 비즈니스 스쿨</span>
-                    <span>네이버 광고 등록</span>
-                    <span>스토어 개설</span>
-                    <span>지역업체 등록</span>
-                    <span>엑스퍼트 등록</span>
+            <div class="footer-ads">
+                <div class="footer-ad-card">
+                    <div class="footer-ad-image"></div>
+                    <div class="footer-ad-content">
+                        <div class="footer-ad-label">AD</div>
+                        <div class="footer-ad-label">패션뷰티&라이프스타일</div>
+                        <div class="footer-ad-title">패이지, 한땀한 바람을 담다</div>
+                        <div class="footer-ad-desc">유니세프 팀 금통원타는 꿈끝 유니세프 팀 알게 될기</div>
+                    </div>
+                </div>
+                <div class="footer-ad-card">
+                    <div class="footer-ad-image"></div>
+                    <div class="footer-ad-content">
+                        <div class="footer-ad-label">AD</div>
+                        <div class="footer-ad-label">스토츠산</div>
+                        <div class="footer-ad-title">Ha여객 t 65억#</div>
+                        <div class="footer-ad-desc">어흥 꿈미나를 더 나에 강투를 꿈는 앙안의 능기</div>
+                    </div>
+                </div>
+                <div class="footer-ad-card">
+                    <div class="footer-ad-image"></div>
+                    <div class="footer-ad-content">
+                        <div class="footer-ad-label">AD</div>
+                        <div class="footer-ad-label">NAVER</div>
+                        <div class="footer-ad-title">네이버 꿈실 플로그</div>
+                        <div class="footer-ad-desc">2026 다이어리 보고 결람요 네이버가 준비한 드리요</div>
+                    </div>
                 </div>
             </div>
-            <div class="link-row">
-                <span class="row-label">Developers</span>
-                <div class="footer-link-list">
-                    <span>네이버 개발자 센터</span>
-                    <span>오픈 API</span>
-                    <span>오픈소스</span>
-                    <span>네이버 D2</span>
-                    <span>네이버 D2SF</span>
-                    <span>네이버 랩스</span>
+            
+            <div class="footer-notice">
+                <div class="notice-left">
+                    공지사항
+                    <span class="notice-text">세종시이바대학교 모집 중</span>
+                </div>
+                <a href="#" class="service-all">서비스 전체보기 ›</a>
+            </div>
+            
+            <div class="footer-middle">
+                <div class="middle-left-links">
+                    <div class="link-row">
+                        <span class="row-label">Partners</span>
+                        <div class="footer-link-list">
+                            <span>프로젝트 꽃</span>
+                            <span>네이버 비즈니스</span>
+                            <span>네이버 비즈니스 스쿨</span>
+                            <span>네이버 광고 등록</span>
+                            <span>스토어 개설</span>
+                            <span>지역업체 등록</span>
+                            <span>엑스퍼트 등록</span>
+                        </div>
+                    </div>
+                    <div class="link-row">
+                        <span class="row-label">Developers</span>
+                        <div class="footer-link-list">
+                            <span>네이버 개발자센터</span>
+                            <span>오픈 API</span>
+                            <span>오픈소스</span>
+                            <span>네이버 D2</span>
+                            <span>네이버 D2SF</span>
+                            <span>네이버 랩스</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="middle-right-apps">
+                    <div class="app-item">
+                        <div class="app-text">
+                            <span class="app-name">웨일 브라우저</span>
+                            <span class="app-sub">이용안내</span>
+                        </div>
+                        <div class="app-icon"></div>
+                    </div>
+                    <div class="app-item">
+                        <div class="app-text">
+                            <span class="app-name">기업 사이트</span>
+                            <span class="app-sub">바로가기</span>
+                        </div>
+                        <div class="app-icon corp">N</div>
+                    </div>
                 </div>
             </div>
-        </div>
-
-        <div class="middle-right-apps">
-            <div class="app-item">
-                <div class="app-text">
-                    <span class="app-name">웨일 브라우저</span>
-                    <span class="app-sub">이용안내</span>
+            
+            <div class="footer-bottom">
+                <div class="bottom-links">
+                    <span>회사소개</span>
+                    <span>인재채용</span>
+                    <span>제휴제안</span>
+                    <span>이용약관</span>
+                    <span style="font-weight: bold;">개인정보처리방침</span>
+                    <span>청소년보호정책</span>
+                    <span>네이버 정책</span>
+                    <span>고객센터</span>
                 </div>
-                <div class="app-icon"></div>
-            </div>
-            <div class="app-item">
-                <div class="app-text">
-                    <span class="app-name">기업 사이트</span>
-                    <span class="app-sub">바로가기</span>
-                </div>
-                <div class="app-icon corp">N</div>
+                <div class="copyright">© NAVER Corp.</div>
             </div>
         </div>
-    </div>
-
-    <div class="footer-bottom">
-        <div class="bottom-links">
-            <span>회사소개</span>
-            <span>인재채용</span>
-            <span>제휴제안</span>
-            <span>이용약관</span>
-            <span style="font-weight: bold; color: #000;">개인정보처리방침</span>
-            <span>청소년보호정책</span>
-            <span>네이버 정책</span>
-            <span>고객센터</span>
-        </div>
-        <div class="copyright">ⓒ NAVER Corp.</div>
-    </div>
-</div>
-</footer>
+    </footer>
     
 </body>
 </html>
